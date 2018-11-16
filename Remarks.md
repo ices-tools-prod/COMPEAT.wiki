@@ -5,7 +5,7 @@ The assessment units size and shape are defined by the contracting parties using
 
 The OSPAR Eutrophication Assessment Tool assume that assessment units cannot overlap one and another and as such one station (defined by a given position, date and time) can only be within one assessment unit.
 
-However looking at the assessment units in context (Sweden, Germany and Netherlands) its apparent that some assessment units overlap both within a country and among countries. This issue will lead to duplicates and bias in the assessment as it stands.
+However looking at the assessment units in context (Sweden, Germany and Netherlands) its apparent that some assessment units overlap both within a country and among countries. This issue will lead to duplicates and bias in the indicator and assessment results as it stands.
 
 | ID | Code    | ID | Code    |
 |----|---------|----|---------|
