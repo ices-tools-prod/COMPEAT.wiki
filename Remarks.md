@@ -36,11 +36,13 @@ How should this issue be addressed?
 
 How should Assessment Units results be translated into Reporting Units?
 
-**Accessions**
-
-**Stations**
-
 **Indicators**
+
+Indicators are defined by the contracting parties according to the guidelines within OSPAR Common Procedure.
+
+The same indicator is calculated differently by different countries and can differ in which months and depth to include and how to do the actual metric.
+
+It would make more sense if the same indicator depends on assessment unit instead country e.g. the assessment units geographical position and characteristic.
 
 **Assessment**
 
