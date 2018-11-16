@@ -1,3 +1,3 @@
 Data work flow
 
-[[https://github.com/ices-tools-dev/OEAT/blob/master/dataflow.png]]
+![dataflow](https://github.com/ices-tools-dev/oeat/blob/master/dataflow.png)
