@@ -1,1 +1,1 @@
-Welcome to the OSPAR Eutrophication Assessment Tool wiki!
+Welcome to the OSPAR Eutrophication Assessment Tool (OEAT) wiki!
