@@ -1,3 +1,3 @@
 Data work flow
 
-![dataflow](images/dataflow.png)
+![dataflow](/wiki/images/dataflow.png)
