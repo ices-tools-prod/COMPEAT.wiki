@@ -30,6 +30,12 @@ However looking at the assessment units in context (Sweden, Germany and Netherla
 | 29 | NLD-001 | 27 | NLD-004 |
 | 29 | NLD-001 | 28 | NLD-006 |
 
+How should this issue be addressed?
+
+**Reporting Units**
+
+How should Assessment Units results be translated into Reporting Units?
+
 **Accessions**
 
 **Stations**
