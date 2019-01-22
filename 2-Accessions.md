@@ -1,2 +1,1 @@
-Accessions
-![accessions](Images/2 Accessions.jpg)
+![Accessions](Images/2-Accessions.jpg)
