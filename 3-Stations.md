@@ -1,3 +1,5 @@
-Stations
-![stations](Images/Stations_Map.png)
-![stations](Images/Stations_Data.png)
+Station Map
+![stations](Images/3 Station Map.jpg)
+
+Station Data
+![stations](Images/3 Station Data.jpg)
