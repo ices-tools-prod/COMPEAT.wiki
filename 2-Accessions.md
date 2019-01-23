@@ -1,1 +1,3 @@
-![Accessions](Images/2-Accessions.jpg)
+The Accessions tab (Figure 2) within the OSPAR Eutrophication Assessment Tool list all data submissions recieved by ICES filtered by OSPAR countries and sorted by descending submission date. Here contracting parties can see if the data they think have been submitted to ICES is also registred as recieved in our system and the process status of the submission e.g. Pending ICES, Pending Submitter or Completed.
+
+![Figure 2: Accessions](Images/2-Accessions.jpg)
