@@ -1,4 +1,4 @@
-Welcome to the OSPAR Eutrophication Assessment Tool (OEAT) wiki!
+Welcome to the OSPAR Common Procedure Eutrophication Assessment Tool (COMPEAT) wiki!
 
-You can find the actual tool at https://ocean.ices.dk/core/oeat.
+You can find the actual tool at https://ocean.ices.dk/core/compeat.
 
